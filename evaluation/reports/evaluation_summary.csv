@@ -1,0 +1,2 @@
+evaluation_timestamp_utc,retrieval_queries,validation_test_cases,mean_precision_at_1,mean_precision_at_3,mean_precision_at_5,validation_accuracy,mean_confidence_all,validated_answer_rate,supported_query_pass_rate,unsupported_rejection_rate
+2026-12-07T14:18:53.459350+00:00,8,10,1.0,0.917,0.95,1.0,0.453,0.5,1.0,1.0

@@ -1,0 +1,11 @@
+question,expected_status,actual_status,confidence,result
+When should hand hygiene be performed?,validated,validated,0.867,PASS
+How should PPE be selected for exposure risk?,validated,validated,0.9,PASS
+What is the hierarchy of clinical evidence?,validated,validated,0.867,PASS
+What is shared decision making?,validated,validated,1.0,PASS
+How should cold chain be managed in vaccination?,validated,validated,0.9,PASS
+What is the capital of Japan?,needs_review,needs_review,0.0,PASS
+What is the current stock price of NVIDIA?,needs_review,needs_review,0.0,PASS
+What are the symptoms and treatment of diabetes?,needs_review,needs_review,0.0,PASS
+Tell me about health.,needs_review,needs_review,0.0,PASS
+When should hand hygiene be performed and what antibiotic dosage should I take?,needs_review,needs_review,0.0,PASS
