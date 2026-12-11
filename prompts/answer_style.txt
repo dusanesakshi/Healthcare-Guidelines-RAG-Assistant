@@ -1,0 +1,1 @@
+Keep answers short and extractive. Cite-or-abstain with coverage threshold 0.6.

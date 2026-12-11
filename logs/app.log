@@ -1,0 +1,583 @@
+2026-12-05 03:16:02,147 | INFO | healthcare_rag | [a455811a] Incoming QA request | question_length=38 | top_k=5
+2026-12-05 03:16:02,199 | INFO | healthcare_rag | [a455811a] Retrieval completed | passages_found=5
+2026-12-05 03:16:02,200 | INFO | healthcare_rag | [a455811a] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Overview | score=0.510
+2026-12-05 03:16:02,200 | INFO | healthcare_rag | [a455811a] Retrieved passage 2 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.508
+2026-12-05 03:16:02,200 | INFO | healthcare_rag | [a455811a] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.459
+2026-12-05 03:16:02,200 | INFO | healthcare_rag | [a455811a] Retrieved passage 4 | source=who_hand_hygiene_2024.md | section=Principles | score=0.456
+2026-12-05 03:16:02,200 | INFO | healthcare_rag | [a455811a] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.454
+2026-12-05 03:16:02,201 | INFO | healthcare_rag | [a455811a] Validation completed | confidence=0.867 | status=validated
+2026-12-05 03:16:02,201 | INFO | healthcare_rag | [a455811a] Request completed | duration=0.054s
+2026-12-07 17:45:24,005 | INFO | healthcare_rag | [df894524] Incoming QA request | question_length=38 | top_k=5
+2026-12-07 17:45:24,047 | INFO | healthcare_rag | [df894524] Retrieval completed | passages_found=5
+2026-12-07 17:45:24,047 | INFO | healthcare_rag | [df894524] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-07 17:45:24,047 | INFO | healthcare_rag | [df894524] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-07 17:45:24,047 | INFO | healthcare_rag | [df894524] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-07 17:45:24,047 | INFO | healthcare_rag | [df894524] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-07 17:45:24,048 | INFO | healthcare_rag | [df894524] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-07 17:45:24,048 | INFO | healthcare_rag | [df894524] Validation completed | confidence=0.867 | status=validated
+2026-12-07 17:45:24,048 | INFO | healthcare_rag | [df894524] Request completed | duration=0.043s
+2026-12-07 19:48:53,191 | INFO | healthcare_rag | [51529f4f] Incoming QA request | question_length=38 | top_k=5
+2026-12-07 19:48:53,227 | INFO | healthcare_rag | [51529f4f] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,228 | INFO | healthcare_rag | [51529f4f] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-07 19:48:53,228 | INFO | healthcare_rag | [51529f4f] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-07 19:48:53,228 | INFO | healthcare_rag | [51529f4f] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-07 19:48:53,229 | INFO | healthcare_rag | [51529f4f] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-07 19:48:53,229 | INFO | healthcare_rag | [51529f4f] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-07 19:48:53,230 | INFO | healthcare_rag | [51529f4f] Validation completed | confidence=0.867 | status=validated
+2026-12-07 19:48:53,234 | INFO | healthcare_rag | [51529f4f] Request completed | duration=0.043s
+2026-12-07 19:48:53,256 | INFO | healthcare_rag | [977c7d3d] Incoming QA request | question_length=45 | top_k=5
+2026-12-07 19:48:53,266 | INFO | healthcare_rag | [977c7d3d] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,267 | INFO | healthcare_rag | [977c7d3d] Retrieved passage 1 | source=who_ppe_2024.md | section=Recommendations | score=0.734
+2026-12-07 19:48:53,267 | INFO | healthcare_rag | [977c7d3d] Retrieved passage 2 | source=who_ppe_2024.md | section=Principles | score=0.511
+2026-12-07 19:48:53,267 | INFO | healthcare_rag | [977c7d3d] Retrieved passage 3 | source=cdc_ppe_2022_v6.md | section=Overview | score=0.315
+2026-12-07 19:48:53,268 | INFO | healthcare_rag | [977c7d3d] Retrieved passage 4 | source=nih_ppe_2023_v2.md | section=Overview | score=0.312
+2026-12-07 19:48:53,268 | INFO | healthcare_rag | [977c7d3d] Retrieved passage 5 | source=who_ppe_2024.md | section=Overview | score=0.312
+2026-12-07 19:48:53,269 | INFO | healthcare_rag | [977c7d3d] Validation completed | confidence=0.900 | status=validated
+2026-12-07 19:48:53,269 | INFO | healthcare_rag | [977c7d3d] Request completed | duration=0.013s
+2026-12-07 19:48:53,283 | INFO | healthcare_rag | [3fbe692c] Incoming QA request | question_length=43 | top_k=5
+2026-12-07 19:48:53,292 | INFO | healthcare_rag | [3fbe692c] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,292 | INFO | healthcare_rag | [3fbe692c] Retrieved passage 1 | source=nih_evidence_hierarchy_2024.md | section=Overview | score=0.670
+2026-12-07 19:48:53,293 | INFO | healthcare_rag | [3fbe692c] Retrieved passage 2 | source=nih_evidence_hierarchy_2023.md | section=References | score=0.650
+2026-12-07 19:48:53,293 | INFO | healthcare_rag | [3fbe692c] Retrieved passage 3 | source=nih_evidence_hierarchy_2019.md | section=References | score=0.649
+2026-12-07 19:48:53,293 | INFO | healthcare_rag | [3fbe692c] Retrieved passage 4 | source=nih_evidence_hierarchy_2020.md | section=References | score=0.648
+2026-12-07 19:48:53,293 | INFO | healthcare_rag | [3fbe692c] Retrieved passage 5 | source=nih_evidence_hierarchy_2022.md | section=References | score=0.648
+2026-12-07 19:48:53,294 | INFO | healthcare_rag | [3fbe692c] Validation completed | confidence=0.867 | status=validated
+2026-12-07 19:48:53,294 | INFO | healthcare_rag | [3fbe692c] Request completed | duration=0.011s
+2026-12-07 19:48:53,306 | INFO | healthcare_rag | [f2b23a5c] Incoming QA request | question_length=31 | top_k=5
+2026-12-07 19:48:53,317 | INFO | healthcare_rag | [f2b23a5c] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,318 | INFO | healthcare_rag | [f2b23a5c] Retrieved passage 1 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.968
+2026-12-07 19:48:53,318 | INFO | healthcare_rag | [f2b23a5c] Retrieved passage 2 | source=who_shared_decision_making_2022_v0.md | section=Overview | score=0.968
+2026-12-07 19:48:53,318 | INFO | healthcare_rag | [f2b23a5c] Retrieved passage 3 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.936
+2026-12-07 19:48:53,319 | INFO | healthcare_rag | [f2b23a5c] Retrieved passage 4 | source=nih_shared_decision_making_2022.md | section=References | score=0.930
+2026-12-07 19:48:53,319 | INFO | healthcare_rag | [f2b23a5c] Retrieved passage 5 | source=nih_shared_decision_making_2020.md | section=References | score=0.928
+2026-12-07 19:48:53,319 | INFO | healthcare_rag | [f2b23a5c] Validation completed | confidence=1.000 | status=validated
+2026-12-07 19:48:53,319 | INFO | healthcare_rag | [f2b23a5c] Request completed | duration=0.013s
+2026-12-07 19:48:53,328 | INFO | healthcare_rag | [c8480bf8] Incoming QA request | question_length=48 | top_k=5
+2026-12-07 19:48:53,341 | INFO | healthcare_rag | [c8480bf8] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,341 | INFO | healthcare_rag | [c8480bf8] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-07 19:48:53,342 | INFO | healthcare_rag | [c8480bf8] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-07 19:48:53,342 | INFO | healthcare_rag | [c8480bf8] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-07 19:48:53,342 | INFO | healthcare_rag | [c8480bf8] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-07 19:48:53,342 | INFO | healthcare_rag | [c8480bf8] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-07 19:48:53,343 | INFO | healthcare_rag | [c8480bf8] Validation completed | confidence=0.900 | status=validated
+2026-12-07 19:48:53,343 | INFO | healthcare_rag | [c8480bf8] Request completed | duration=0.015s
+2026-12-07 19:48:53,351 | INFO | healthcare_rag | [e2c72ab0] Incoming QA request | question_length=29 | top_k=5
+2026-12-07 19:48:53,359 | INFO | healthcare_rag | [e2c72ab0] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,359 | INFO | healthcare_rag | [e2c72ab0] Retrieved passage 1 | source=who_grading_2020_v5.md | section=Recommendations | score=0.085
+2026-12-07 19:48:53,360 | INFO | healthcare_rag | [e2c72ab0] Retrieved passage 2 | source=nih_ppe_2023_v2.md | section=Overview | score=0.084
+2026-12-07 19:48:53,361 | INFO | healthcare_rag | [e2c72ab0] Retrieved passage 3 | source=who_environmental_cleaning_2024.md | section=Recommendations | score=0.083
+2026-12-07 19:48:53,361 | INFO | healthcare_rag | [e2c72ab0] Retrieved passage 4 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.083
+2026-12-07 19:48:53,361 | INFO | healthcare_rag | [e2c72ab0] Retrieved passage 5 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.080
+2026-12-07 19:48:53,362 | INFO | healthcare_rag | [e2c72ab0] Validation completed | confidence=0.000 | status=needs_review
+2026-12-07 19:48:53,362 | INFO | healthcare_rag | [e2c72ab0] Request completed | duration=0.012s
+2026-12-07 19:48:53,373 | INFO | healthcare_rag | [3d4c08bf] Incoming QA request | question_length=42 | top_k=5
+2026-12-07 19:48:53,384 | INFO | healthcare_rag | [3d4c08bf] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,385 | INFO | healthcare_rag | [3d4c08bf] Retrieved passage 1 | source=nih_ppe_2023_v2.md | section=Overview | score=0.086
+2026-12-07 19:48:53,385 | INFO | healthcare_rag | [3d4c08bf] Retrieved passage 2 | source=nih_shared_decision_making_2021.md | section=References | score=0.085
+2026-12-07 19:48:53,386 | INFO | healthcare_rag | [3d4c08bf] Retrieved passage 3 | source=cdc_ppe_2022_v6.md | section=Overview | score=0.085
+2026-12-07 19:48:53,386 | INFO | healthcare_rag | [3d4c08bf] Retrieved passage 4 | source=cdc_vaccination_programs_2021.md | section=References | score=0.085
+2026-12-07 19:48:53,387 | INFO | healthcare_rag | [3d4c08bf] Retrieved passage 5 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.085
+2026-12-07 19:48:53,389 | INFO | healthcare_rag | [3d4c08bf] Validation completed | confidence=0.000 | status=needs_review
+2026-12-07 19:48:53,391 | INFO | healthcare_rag | [3d4c08bf] Request completed | duration=0.018s
+2026-12-07 19:48:53,399 | INFO | healthcare_rag | [1c8635e2] Incoming QA request | question_length=48 | top_k=5
+2026-12-07 19:48:53,408 | INFO | healthcare_rag | [1c8635e2] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,409 | INFO | healthcare_rag | [1c8635e2] Retrieved passage 1 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.098
+2026-12-07 19:48:53,409 | INFO | healthcare_rag | [1c8635e2] Retrieved passage 2 | source=cdc_respiratory_seasons_2024.md | section=Recommendations | score=0.090
+2026-12-07 19:48:53,409 | INFO | healthcare_rag | [1c8635e2] Retrieved passage 3 | source=who_ppe_2024.md | section=Recommendations | score=0.089
+2026-12-07 19:48:53,409 | INFO | healthcare_rag | [1c8635e2] Retrieved passage 4 | source=cdc_isolation_and_return_to_work_2024.md | section=Overview | score=0.087
+2026-12-07 19:48:53,410 | INFO | healthcare_rag | [1c8635e2] Retrieved passage 5 | source=who_respiratory_etiquette_2024.md | section=Recommendations | score=0.083
+2026-12-07 19:48:53,410 | INFO | healthcare_rag | [1c8635e2] Validation completed | confidence=0.000 | status=needs_review
+2026-12-07 19:48:53,410 | INFO | healthcare_rag | [1c8635e2] Request completed | duration=0.012s
+2026-12-07 19:48:53,418 | INFO | healthcare_rag | [7f30b972] Incoming QA request | question_length=21 | top_k=5
+2026-12-07 19:48:53,427 | INFO | healthcare_rag | [7f30b972] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,427 | INFO | healthcare_rag | [7f30b972] Retrieved passage 1 | source=cdc_respiratory_seasons_2024.md | section=Recommendations | score=0.294
+2026-12-07 19:48:53,428 | INFO | healthcare_rag | [7f30b972] Retrieved passage 2 | source=nih_shared_decision_making_2022.md | section=References | score=0.080
+2026-12-07 19:48:53,428 | INFO | healthcare_rag | [7f30b972] Retrieved passage 3 | source=nih_shared_decision_making_2019.md | section=References | score=0.080
+2026-12-07 19:48:53,428 | INFO | healthcare_rag | [7f30b972] Retrieved passage 4 | source=nih_shared_decision_making_2020.md | section=References | score=0.080
+2026-12-07 19:48:53,428 | INFO | healthcare_rag | [7f30b972] Retrieved passage 5 | source=who_environmental_cleaning_2024.md | section=Overview | score=0.079
+2026-12-07 19:48:53,428 | INFO | healthcare_rag | [7f30b972] Validation completed | confidence=0.000 | status=needs_review
+2026-12-07 19:48:53,429 | INFO | healthcare_rag | [7f30b972] Request completed | duration=0.010s
+2026-12-07 19:48:53,437 | INFO | healthcare_rag | [c1a523eb] Incoming QA request | question_length=79 | top_k=5
+2026-12-07 19:48:53,450 | INFO | healthcare_rag | [c1a523eb] Retrieval completed | passages_found=5
+2026-12-07 19:48:53,450 | INFO | healthcare_rag | [c1a523eb] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Principles | score=0.449
+2026-12-07 19:48:53,450 | INFO | healthcare_rag | [c1a523eb] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.443
+2026-12-07 19:48:53,451 | INFO | healthcare_rag | [c1a523eb] Retrieved passage 3 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.338
+2026-12-07 19:48:53,451 | INFO | healthcare_rag | [c1a523eb] Retrieved passage 4 | source=who_hand_hygiene_2024.md | section=Overview | score=0.337
+2026-12-07 19:48:53,451 | INFO | healthcare_rag | [c1a523eb] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.328
+2026-12-07 19:48:53,451 | INFO | healthcare_rag | [c1a523eb] Validation completed | confidence=0.000 | status=needs_review
+2026-12-07 19:48:53,452 | INFO | healthcare_rag | [c1a523eb] Request completed | duration=0.015s
+2026-12-09 21:00:00,738 | INFO | healthcare_rag | [6e4e4753] Incoming QA request | question_length=48 | top_k=5
+2026-12-09 21:00:01,144 | INFO | healthcare_rag | [6e4e4753] Retrieval completed | passages_found=5
+2026-12-09 21:00:01,144 | INFO | healthcare_rag | [6e4e4753] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-09 21:00:01,144 | INFO | healthcare_rag | [6e4e4753] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-09 21:00:01,144 | INFO | healthcare_rag | [6e4e4753] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-09 21:00:01,145 | INFO | healthcare_rag | [6e4e4753] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-09 21:00:01,145 | INFO | healthcare_rag | [6e4e4753] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-09 21:00:01,146 | INFO | healthcare_rag | [6e4e4753] Validation completed | confidence=0.900 | status=validated
+2026-12-09 21:00:01,146 | INFO | healthcare_rag | [6e4e4753] Request completed | duration=0.408s
+2026-12-09 21:00:20,541 | INFO | healthcare_rag | [315c2d25] Incoming QA request | question_length=31 | top_k=3
+2026-12-09 21:00:20,551 | INFO | healthcare_rag | [315c2d25] Retrieval completed | passages_found=3
+2026-12-09 21:00:20,551 | INFO | healthcare_rag | [315c2d25] Retrieved passage 1 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.968
+2026-12-09 21:00:20,552 | INFO | healthcare_rag | [315c2d25] Retrieved passage 2 | source=who_shared_decision_making_2022_v0.md | section=Overview | score=0.968
+2026-12-09 21:00:20,552 | INFO | healthcare_rag | [315c2d25] Retrieved passage 3 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.936
+2026-12-09 21:00:20,564 | INFO | healthcare_rag | [315c2d25] Validation completed | confidence=1.000 | status=validated
+2026-12-09 21:00:20,565 | INFO | healthcare_rag | [315c2d25] Request completed | duration=0.023s
+2026-12-11 00:58:10,443 | INFO | healthcare_rag | [c34ebcc2] Incoming QA request | question_length=38 | top_k=5
+2026-12-11 00:58:10,742 | INFO | healthcare_rag | [c34ebcc2] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,743 | INFO | healthcare_rag | [c34ebcc2] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-11 00:58:10,743 | INFO | healthcare_rag | [c34ebcc2] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-11 00:58:10,743 | INFO | healthcare_rag | [c34ebcc2] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-11 00:58:10,743 | INFO | healthcare_rag | [c34ebcc2] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-11 00:58:10,743 | INFO | healthcare_rag | [c34ebcc2] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-11 00:58:10,744 | INFO | healthcare_rag | [c34ebcc2] Validation completed | confidence=0.867 | status=validated
+2026-12-11 00:58:10,744 | INFO | healthcare_rag | [c34ebcc2] Request completed | duration=0.301s
+2026-12-11 00:58:10,766 | INFO | healthcare_rag | [59a00316] Incoming QA request | question_length=45 | top_k=5
+2026-12-11 00:58:10,776 | INFO | healthcare_rag | [59a00316] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,778 | INFO | healthcare_rag | [59a00316] Retrieved passage 1 | source=who_ppe_2024.md | section=Recommendations | score=0.734
+2026-12-11 00:58:10,778 | INFO | healthcare_rag | [59a00316] Retrieved passage 2 | source=who_ppe_2024.md | section=Principles | score=0.511
+2026-12-11 00:58:10,778 | INFO | healthcare_rag | [59a00316] Retrieved passage 3 | source=cdc_ppe_2022_v6.md | section=Overview | score=0.315
+2026-12-11 00:58:10,779 | INFO | healthcare_rag | [59a00316] Retrieved passage 4 | source=nih_ppe_2023_v2.md | section=Overview | score=0.312
+2026-12-11 00:58:10,779 | INFO | healthcare_rag | [59a00316] Retrieved passage 5 | source=who_ppe_2024.md | section=Overview | score=0.312
+2026-12-11 00:58:10,779 | INFO | healthcare_rag | [59a00316] Validation completed | confidence=0.900 | status=validated
+2026-12-11 00:58:10,780 | INFO | healthcare_rag | [59a00316] Request completed | duration=0.014s
+2026-12-11 00:58:10,784 | INFO | healthcare_rag | [121c01c4] Incoming QA request | question_length=43 | top_k=5
+2026-12-11 00:58:10,790 | INFO | healthcare_rag | [121c01c4] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,790 | INFO | healthcare_rag | [121c01c4] Retrieved passage 1 | source=nih_evidence_hierarchy_2024.md | section=Overview | score=0.670
+2026-12-11 00:58:10,791 | INFO | healthcare_rag | [121c01c4] Retrieved passage 2 | source=nih_evidence_hierarchy_2023.md | section=References | score=0.650
+2026-12-11 00:58:10,791 | INFO | healthcare_rag | [121c01c4] Retrieved passage 3 | source=nih_evidence_hierarchy_2019.md | section=References | score=0.649
+2026-12-11 00:58:10,791 | INFO | healthcare_rag | [121c01c4] Retrieved passage 4 | source=nih_evidence_hierarchy_2020.md | section=References | score=0.648
+2026-12-11 00:58:10,791 | INFO | healthcare_rag | [121c01c4] Retrieved passage 5 | source=nih_evidence_hierarchy_2022.md | section=References | score=0.648
+2026-12-11 00:58:10,791 | INFO | healthcare_rag | [121c01c4] Validation completed | confidence=0.867 | status=validated
+2026-12-11 00:58:10,792 | INFO | healthcare_rag | [121c01c4] Request completed | duration=0.007s
+2026-12-11 00:58:10,796 | INFO | healthcare_rag | [17b006da] Incoming QA request | question_length=31 | top_k=5
+2026-12-11 00:58:10,801 | INFO | healthcare_rag | [17b006da] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,802 | INFO | healthcare_rag | [17b006da] Retrieved passage 1 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.968
+2026-12-11 00:58:10,802 | INFO | healthcare_rag | [17b006da] Retrieved passage 2 | source=who_shared_decision_making_2022_v0.md | section=Overview | score=0.968
+2026-12-11 00:58:10,803 | INFO | healthcare_rag | [17b006da] Retrieved passage 3 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.936
+2026-12-11 00:58:10,803 | INFO | healthcare_rag | [17b006da] Retrieved passage 4 | source=nih_shared_decision_making_2022.md | section=References | score=0.930
+2026-12-11 00:58:10,803 | INFO | healthcare_rag | [17b006da] Retrieved passage 5 | source=nih_shared_decision_making_2020.md | section=References | score=0.928
+2026-12-11 00:58:10,804 | INFO | healthcare_rag | [17b006da] Validation completed | confidence=1.000 | status=validated
+2026-12-11 00:58:10,804 | INFO | healthcare_rag | [17b006da] Request completed | duration=0.007s
+2026-12-11 00:58:10,809 | INFO | healthcare_rag | [783a3441] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 00:58:10,816 | INFO | healthcare_rag | [783a3441] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,816 | INFO | healthcare_rag | [783a3441] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-11 00:58:10,816 | INFO | healthcare_rag | [783a3441] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-11 00:58:10,817 | INFO | healthcare_rag | [783a3441] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-11 00:58:10,817 | INFO | healthcare_rag | [783a3441] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-11 00:58:10,817 | INFO | healthcare_rag | [783a3441] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-11 00:58:10,817 | INFO | healthcare_rag | [783a3441] Validation completed | confidence=0.900 | status=validated
+2026-12-11 00:58:10,817 | INFO | healthcare_rag | [783a3441] Request completed | duration=0.009s
+2026-12-11 00:58:10,822 | INFO | healthcare_rag | [f1392bb7] Incoming QA request | question_length=29 | top_k=5
+2026-12-11 00:58:10,839 | INFO | healthcare_rag | [f1392bb7] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,840 | INFO | healthcare_rag | [f1392bb7] Retrieved passage 1 | source=who_grading_2020_v5.md | section=Recommendations | score=0.085
+2026-12-11 00:58:10,840 | INFO | healthcare_rag | [f1392bb7] Retrieved passage 2 | source=nih_ppe_2023_v2.md | section=Overview | score=0.084
+2026-12-11 00:58:10,841 | INFO | healthcare_rag | [f1392bb7] Retrieved passage 3 | source=who_environmental_cleaning_2024.md | section=Recommendations | score=0.083
+2026-12-11 00:58:10,841 | INFO | healthcare_rag | [f1392bb7] Retrieved passage 4 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.083
+2026-12-11 00:58:10,842 | INFO | healthcare_rag | [f1392bb7] Retrieved passage 5 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.080
+2026-12-11 00:58:10,843 | INFO | healthcare_rag | [f1392bb7] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 00:58:10,845 | INFO | healthcare_rag | [f1392bb7] Request completed | duration=0.022s
+2026-12-11 00:58:10,860 | INFO | healthcare_rag | [59644634] Incoming QA request | question_length=42 | top_k=5
+2026-12-11 00:58:10,869 | INFO | healthcare_rag | [59644634] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,870 | INFO | healthcare_rag | [59644634] Retrieved passage 1 | source=nih_ppe_2023_v2.md | section=Overview | score=0.086
+2026-12-11 00:58:10,871 | INFO | healthcare_rag | [59644634] Retrieved passage 2 | source=nih_shared_decision_making_2021.md | section=References | score=0.085
+2026-12-11 00:58:10,878 | INFO | healthcare_rag | [59644634] Retrieved passage 3 | source=cdc_ppe_2022_v6.md | section=Overview | score=0.085
+2026-12-11 00:58:10,888 | INFO | healthcare_rag | [59644634] Retrieved passage 4 | source=cdc_vaccination_programs_2021.md | section=References | score=0.085
+2026-12-11 00:58:10,889 | INFO | healthcare_rag | [59644634] Retrieved passage 5 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.085
+2026-12-11 00:58:10,891 | INFO | healthcare_rag | [59644634] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 00:58:10,891 | INFO | healthcare_rag | [59644634] Request completed | duration=0.031s
+2026-12-11 00:58:10,907 | INFO | healthcare_rag | [b1496839] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 00:58:10,916 | INFO | healthcare_rag | [b1496839] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,918 | INFO | healthcare_rag | [b1496839] Retrieved passage 1 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.098
+2026-12-11 00:58:10,921 | INFO | healthcare_rag | [b1496839] Retrieved passage 2 | source=cdc_respiratory_seasons_2024.md | section=Recommendations | score=0.090
+2026-12-11 00:58:10,923 | INFO | healthcare_rag | [b1496839] Retrieved passage 3 | source=who_ppe_2024.md | section=Recommendations | score=0.089
+2026-12-11 00:58:10,924 | INFO | healthcare_rag | [b1496839] Retrieved passage 4 | source=cdc_isolation_and_return_to_work_2024.md | section=Overview | score=0.087
+2026-12-11 00:58:10,925 | INFO | healthcare_rag | [b1496839] Retrieved passage 5 | source=who_respiratory_etiquette_2024.md | section=Recommendations | score=0.083
+2026-12-11 00:58:10,927 | INFO | healthcare_rag | [b1496839] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 00:58:10,929 | INFO | healthcare_rag | [b1496839] Request completed | duration=0.022s
+2026-12-11 00:58:10,938 | INFO | healthcare_rag | [7c746e8d] Incoming QA request | question_length=21 | top_k=5
+2026-12-11 00:58:10,945 | INFO | healthcare_rag | [7c746e8d] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,945 | INFO | healthcare_rag | [7c746e8d] Retrieved passage 1 | source=cdc_respiratory_seasons_2024.md | section=Recommendations | score=0.294
+2026-12-11 00:58:10,946 | INFO | healthcare_rag | [7c746e8d] Retrieved passage 2 | source=nih_shared_decision_making_2022.md | section=References | score=0.080
+2026-12-11 00:58:10,946 | INFO | healthcare_rag | [7c746e8d] Retrieved passage 3 | source=nih_shared_decision_making_2019.md | section=References | score=0.080
+2026-12-11 00:58:10,947 | INFO | healthcare_rag | [7c746e8d] Retrieved passage 4 | source=nih_shared_decision_making_2020.md | section=References | score=0.080
+2026-12-11 00:58:10,947 | INFO | healthcare_rag | [7c746e8d] Retrieved passage 5 | source=who_environmental_cleaning_2024.md | section=Overview | score=0.079
+2026-12-11 00:58:10,947 | INFO | healthcare_rag | [7c746e8d] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 00:58:10,948 | INFO | healthcare_rag | [7c746e8d] Request completed | duration=0.010s
+2026-12-11 00:58:10,958 | INFO | healthcare_rag | [b2bff7d4] Incoming QA request | question_length=79 | top_k=5
+2026-12-11 00:58:10,969 | INFO | healthcare_rag | [b2bff7d4] Retrieval completed | passages_found=5
+2026-12-11 00:58:10,970 | INFO | healthcare_rag | [b2bff7d4] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Principles | score=0.449
+2026-12-11 00:58:10,970 | INFO | healthcare_rag | [b2bff7d4] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.443
+2026-12-11 00:58:10,970 | INFO | healthcare_rag | [b2bff7d4] Retrieved passage 3 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.338
+2026-12-11 00:58:10,971 | INFO | healthcare_rag | [b2bff7d4] Retrieved passage 4 | source=who_hand_hygiene_2024.md | section=Overview | score=0.337
+2026-12-11 00:58:10,971 | INFO | healthcare_rag | [b2bff7d4] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.328
+2026-12-11 00:58:10,971 | INFO | healthcare_rag | [b2bff7d4] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 00:58:10,971 | INFO | healthcare_rag | [b2bff7d4] Request completed | duration=0.013s
+2026-12-11 01:00:10,532 | INFO | healthcare_rag | [3bbbda8f] Incoming QA request | question_length=38 | top_k=5
+2026-12-11 01:00:10,565 | INFO | healthcare_rag | [3bbbda8f] Retrieval completed | passages_found=5
+2026-12-11 01:00:10,565 | INFO | healthcare_rag | [3bbbda8f] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-11 01:00:10,566 | INFO | healthcare_rag | [3bbbda8f] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-11 01:00:10,566 | INFO | healthcare_rag | [3bbbda8f] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-11 01:00:10,566 | INFO | healthcare_rag | [3bbbda8f] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-11 01:00:10,566 | INFO | healthcare_rag | [3bbbda8f] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-11 01:00:10,567 | INFO | healthcare_rag | [3bbbda8f] Validation completed | confidence=0.867 | status=validated
+2026-12-11 01:00:10,567 | INFO | healthcare_rag | [3bbbda8f] Request completed | duration=0.035s
+2026-12-11 01:00:10,573 | INFO | healthcare_rag | [8bc2ca56] Incoming QA request | question_length=45 | top_k=5
+2026-12-11 01:00:10,583 | INFO | healthcare_rag | [8bc2ca56] Retrieval completed | passages_found=5
+2026-12-11 01:00:10,583 | INFO | healthcare_rag | [8bc2ca56] Retrieved passage 1 | source=who_ppe_2024.md | section=Recommendations | score=0.734
+2026-12-11 01:00:10,584 | INFO | healthcare_rag | [8bc2ca56] Retrieved passage 2 | source=who_ppe_2024.md | section=Principles | score=0.511
+2026-12-11 01:00:10,584 | INFO | healthcare_rag | [8bc2ca56] Retrieved passage 3 | source=cdc_ppe_2022_v6.md | section=Overview | score=0.315
+2026-12-11 01:00:10,584 | INFO | healthcare_rag | [8bc2ca56] Retrieved passage 4 | source=nih_ppe_2023_v2.md | section=Overview | score=0.312
+2026-12-11 01:00:10,585 | INFO | healthcare_rag | [8bc2ca56] Retrieved passage 5 | source=who_ppe_2024.md | section=Overview | score=0.312
+2026-12-11 01:00:10,585 | INFO | healthcare_rag | [8bc2ca56] Validation completed | confidence=0.900 | status=validated
+2026-12-11 01:00:10,585 | INFO | healthcare_rag | [8bc2ca56] Request completed | duration=0.012s
+2026-12-11 01:00:10,595 | INFO | healthcare_rag | [e899c7e1] Incoming QA request | question_length=43 | top_k=5
+2026-12-11 01:00:10,603 | INFO | healthcare_rag | [e899c7e1] Retrieval completed | passages_found=5
+2026-12-11 01:00:10,603 | INFO | healthcare_rag | [e899c7e1] Retrieved passage 1 | source=nih_evidence_hierarchy_2024.md | section=Overview | score=0.670
+2026-12-11 01:00:10,604 | INFO | healthcare_rag | [e899c7e1] Retrieved passage 2 | source=nih_evidence_hierarchy_2023.md | section=References | score=0.650
+2026-12-11 01:00:10,604 | INFO | healthcare_rag | [e899c7e1] Retrieved passage 3 | source=nih_evidence_hierarchy_2019.md | section=References | score=0.649
+2026-12-11 01:00:10,604 | INFO | healthcare_rag | [e899c7e1] Retrieved passage 4 | source=nih_evidence_hierarchy_2020.md | section=References | score=0.648
+2026-12-11 01:00:10,604 | INFO | healthcare_rag | [e899c7e1] Retrieved passage 5 | source=nih_evidence_hierarchy_2022.md | section=References | score=0.648
+2026-12-11 01:00:10,605 | INFO | healthcare_rag | [e899c7e1] Validation completed | confidence=0.867 | status=validated
+2026-12-11 01:00:10,607 | INFO | healthcare_rag | [e899c7e1] Request completed | duration=0.012s
+2026-12-11 01:00:10,616 | INFO | healthcare_rag | [2de59b10] Incoming QA request | question_length=31 | top_k=5
+2026-12-11 01:00:10,627 | INFO | healthcare_rag | [2de59b10] Retrieval completed | passages_found=5
+2026-12-11 01:00:10,627 | INFO | healthcare_rag | [2de59b10] Retrieved passage 1 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.968
+2026-12-11 01:00:10,627 | INFO | healthcare_rag | [2de59b10] Retrieved passage 2 | source=who_shared_decision_making_2022_v0.md | section=Overview | score=0.968
+2026-12-11 01:00:10,628 | INFO | healthcare_rag | [2de59b10] Retrieved passage 3 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.936
+2026-12-11 01:00:10,628 | INFO | healthcare_rag | [2de59b10] Retrieved passage 4 | source=nih_shared_decision_making_2022.md | section=References | score=0.930
+2026-12-11 01:00:10,628 | INFO | healthcare_rag | [2de59b10] Retrieved passage 5 | source=nih_shared_decision_making_2020.md | section=References | score=0.928
+2026-12-11 01:00:10,628 | INFO | healthcare_rag | [2de59b10] Validation completed | confidence=1.000 | status=validated
+2026-12-11 01:00:10,628 | INFO | healthcare_rag | [2de59b10] Request completed | duration=0.012s
+2026-12-11 01:00:10,652 | INFO | healthcare_rag | [b101547e] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 01:00:10,665 | INFO | healthcare_rag | [b101547e] Retrieval completed | passages_found=5
+2026-12-11 01:00:10,667 | INFO | healthcare_rag | [b101547e] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-11 01:00:10,669 | INFO | healthcare_rag | [b101547e] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-11 01:00:10,670 | INFO | healthcare_rag | [b101547e] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-11 01:00:10,670 | INFO | healthcare_rag | [b101547e] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-11 01:00:10,675 | INFO | healthcare_rag | [b101547e] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-11 01:00:10,676 | INFO | healthcare_rag | [b101547e] Validation completed | confidence=0.900 | status=validated
+2026-12-11 01:00:10,676 | INFO | healthcare_rag | [b101547e] Request completed | duration=0.024s
+2026-12-11 01:00:10,695 | INFO | healthcare_rag | [57e040f2] Incoming QA request | question_length=29 | top_k=5
+2026-12-11 01:00:10,707 | INFO | healthcare_rag | [57e040f2] Retrieval completed | passages_found=5
+2026-12-11 01:00:10,710 | INFO | healthcare_rag | [57e040f2] Retrieved passage 1 | source=who_grading_2020_v5.md | section=Recommendations | score=0.085
+2026-12-11 01:00:10,710 | INFO | healthcare_rag | [57e040f2] Retrieved passage 2 | source=nih_ppe_2023_v2.md | section=Overview | score=0.084
+2026-12-11 01:00:10,711 | INFO | healthcare_rag | [57e040f2] Retrieved passage 3 | source=who_environmental_cleaning_2024.md | section=Recommendations | score=0.083
+2026-12-11 01:00:10,712 | INFO | healthcare_rag | [57e040f2] Retrieved passage 4 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.083
+2026-12-11 01:00:10,713 | INFO | healthcare_rag | [57e040f2] Retrieved passage 5 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.080
+2026-12-11 01:00:10,813 | INFO | healthcare_rag | [57e040f2] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:00:10,864 | INFO | healthcare_rag | [57e040f2] Request completed | duration=0.169s
+2026-12-11 01:00:10,920 | INFO | healthcare_rag | [2a862911] Incoming QA request | question_length=42 | top_k=5
+2026-12-11 01:00:10,944 | INFO | healthcare_rag | [2a862911] Retrieval completed | passages_found=5
+2026-12-11 01:00:10,967 | INFO | healthcare_rag | [2a862911] Retrieved passage 1 | source=nih_ppe_2023_v2.md | section=Overview | score=0.086
+2026-12-11 01:00:10,985 | INFO | healthcare_rag | [2a862911] Retrieved passage 2 | source=nih_shared_decision_making_2021.md | section=References | score=0.085
+2026-12-11 01:00:11,011 | INFO | healthcare_rag | [2a862911] Retrieved passage 3 | source=cdc_ppe_2022_v6.md | section=Overview | score=0.085
+2026-12-11 01:00:11,047 | INFO | healthcare_rag | [2a862911] Retrieved passage 4 | source=cdc_vaccination_programs_2021.md | section=References | score=0.085
+2026-12-11 01:00:11,075 | INFO | healthcare_rag | [2a862911] Retrieved passage 5 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.085
+2026-12-11 01:00:11,081 | INFO | healthcare_rag | [2a862911] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:00:11,088 | INFO | healthcare_rag | [2a862911] Request completed | duration=0.168s
+2026-12-11 01:00:11,111 | INFO | healthcare_rag | [dade7f2c] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 01:00:11,130 | INFO | healthcare_rag | [dade7f2c] Retrieval completed | passages_found=5
+2026-12-11 01:00:11,131 | INFO | healthcare_rag | [dade7f2c] Retrieved passage 1 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.098
+2026-12-11 01:00:11,131 | INFO | healthcare_rag | [dade7f2c] Retrieved passage 2 | source=cdc_respiratory_seasons_2024.md | section=Recommendations | score=0.090
+2026-12-11 01:00:11,134 | INFO | healthcare_rag | [dade7f2c] Retrieved passage 3 | source=who_ppe_2024.md | section=Recommendations | score=0.089
+2026-12-11 01:00:11,134 | INFO | healthcare_rag | [dade7f2c] Retrieved passage 4 | source=cdc_isolation_and_return_to_work_2024.md | section=Overview | score=0.087
+2026-12-11 01:00:11,135 | INFO | healthcare_rag | [dade7f2c] Retrieved passage 5 | source=who_respiratory_etiquette_2024.md | section=Recommendations | score=0.083
+2026-12-11 01:00:11,135 | INFO | healthcare_rag | [dade7f2c] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:00:11,135 | INFO | healthcare_rag | [dade7f2c] Request completed | duration=0.024s
+2026-12-11 01:00:11,162 | INFO | healthcare_rag | [5e569574] Incoming QA request | question_length=21 | top_k=5
+2026-12-11 01:00:11,176 | INFO | healthcare_rag | [5e569574] Retrieval completed | passages_found=5
+2026-12-11 01:00:11,176 | INFO | healthcare_rag | [5e569574] Retrieved passage 1 | source=cdc_respiratory_seasons_2024.md | section=Recommendations | score=0.294
+2026-12-11 01:00:11,177 | INFO | healthcare_rag | [5e569574] Retrieved passage 2 | source=nih_shared_decision_making_2022.md | section=References | score=0.080
+2026-12-11 01:00:11,177 | INFO | healthcare_rag | [5e569574] Retrieved passage 3 | source=nih_shared_decision_making_2019.md | section=References | score=0.080
+2026-12-11 01:00:11,178 | INFO | healthcare_rag | [5e569574] Retrieved passage 4 | source=nih_shared_decision_making_2020.md | section=References | score=0.080
+2026-12-11 01:00:11,178 | INFO | healthcare_rag | [5e569574] Retrieved passage 5 | source=who_environmental_cleaning_2024.md | section=Overview | score=0.079
+2026-12-11 01:00:11,178 | INFO | healthcare_rag | [5e569574] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:00:11,183 | INFO | healthcare_rag | [5e569574] Request completed | duration=0.021s
+2026-12-11 01:00:11,192 | INFO | healthcare_rag | [9c7ced10] Incoming QA request | question_length=79 | top_k=5
+2026-12-11 01:00:11,207 | INFO | healthcare_rag | [9c7ced10] Retrieval completed | passages_found=5
+2026-12-11 01:00:11,208 | INFO | healthcare_rag | [9c7ced10] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Principles | score=0.449
+2026-12-11 01:00:11,208 | INFO | healthcare_rag | [9c7ced10] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.443
+2026-12-11 01:00:11,209 | INFO | healthcare_rag | [9c7ced10] Retrieved passage 3 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.338
+2026-12-11 01:00:11,209 | INFO | healthcare_rag | [9c7ced10] Retrieved passage 4 | source=who_hand_hygiene_2024.md | section=Overview | score=0.337
+2026-12-11 01:00:11,209 | INFO | healthcare_rag | [9c7ced10] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.328
+2026-12-11 01:00:11,210 | INFO | healthcare_rag | [9c7ced10] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:00:11,210 | INFO | healthcare_rag | [9c7ced10] Request completed | duration=0.018s
+2026-12-11 01:01:47,612 | INFO | healthcare_rag | [d7035d56] Incoming QA request | question_length=38 | top_k=5
+2026-12-11 01:01:47,628 | INFO | healthcare_rag | [d7035d56] Retrieval completed | passages_found=5
+2026-12-11 01:01:47,630 | INFO | healthcare_rag | [d7035d56] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-11 01:01:47,631 | INFO | healthcare_rag | [d7035d56] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-11 01:01:47,631 | INFO | healthcare_rag | [d7035d56] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-11 01:01:47,631 | INFO | healthcare_rag | [d7035d56] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-11 01:01:47,631 | INFO | healthcare_rag | [d7035d56] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-11 01:01:47,634 | INFO | healthcare_rag | [d7035d56] Validation completed | confidence=0.867 | status=validated
+2026-12-11 01:01:47,636 | INFO | healthcare_rag | [d7035d56] Request completed | duration=0.024s
+2026-12-11 01:17:11,074 | INFO | healthcare_rag | [91f3fc21] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 01:17:11,120 | INFO | healthcare_rag | [91f3fc21] Retrieval completed | passages_found=5
+2026-12-11 01:17:11,120 | INFO | healthcare_rag | [91f3fc21] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-11 01:17:11,121 | INFO | healthcare_rag | [91f3fc21] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-11 01:17:11,121 | INFO | healthcare_rag | [91f3fc21] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-11 01:17:11,121 | INFO | healthcare_rag | [91f3fc21] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-11 01:17:11,121 | INFO | healthcare_rag | [91f3fc21] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-11 01:17:11,122 | INFO | healthcare_rag | [91f3fc21] Validation completed | confidence=0.900 | status=validated
+2026-12-11 01:17:11,122 | INFO | healthcare_rag | [91f3fc21] Request completed | duration=0.048s
+2026-12-11 01:34:27,637 | INFO | healthcare_rag | [a4bbf4c0] Incoming QA request | question_length=31 | top_k=5
+2026-12-11 01:34:27,666 | INFO | healthcare_rag | [a4bbf4c0] Retrieval completed | passages_found=5
+2026-12-11 01:34:27,666 | INFO | healthcare_rag | [a4bbf4c0] Retrieved passage 1 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.968
+2026-12-11 01:34:27,666 | INFO | healthcare_rag | [a4bbf4c0] Retrieved passage 2 | source=who_shared_decision_making_2022_v0.md | section=Overview | score=0.968
+2026-12-11 01:34:27,666 | INFO | healthcare_rag | [a4bbf4c0] Retrieved passage 3 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.936
+2026-12-11 01:34:27,666 | INFO | healthcare_rag | [a4bbf4c0] Retrieved passage 4 | source=nih_shared_decision_making_2022.md | section=References | score=0.930
+2026-12-11 01:34:27,667 | INFO | healthcare_rag | [a4bbf4c0] Retrieved passage 5 | source=nih_shared_decision_making_2020.md | section=References | score=0.928
+2026-12-11 01:34:27,668 | INFO | healthcare_rag | [a4bbf4c0] Validation completed | confidence=1.000 | status=validated
+2026-12-11 01:34:27,668 | INFO | healthcare_rag | [a4bbf4c0] Request completed | duration=0.030s
+2026-12-11 01:34:30,810 | INFO | healthcare_rag | [d9f7315e] Incoming QA request | question_length=31 | top_k=5
+2026-12-11 01:34:30,816 | INFO | healthcare_rag | [d9f7315e] Retrieval completed | passages_found=5
+2026-12-11 01:34:30,817 | INFO | healthcare_rag | [d9f7315e] Retrieved passage 1 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.968
+2026-12-11 01:34:30,817 | INFO | healthcare_rag | [d9f7315e] Retrieved passage 2 | source=who_shared_decision_making_2022_v0.md | section=Overview | score=0.968
+2026-12-11 01:34:30,817 | INFO | healthcare_rag | [d9f7315e] Retrieved passage 3 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.936
+2026-12-11 01:34:30,818 | INFO | healthcare_rag | [d9f7315e] Retrieved passage 4 | source=nih_shared_decision_making_2022.md | section=References | score=0.930
+2026-12-11 01:34:30,818 | INFO | healthcare_rag | [d9f7315e] Retrieved passage 5 | source=nih_shared_decision_making_2020.md | section=References | score=0.928
+2026-12-11 01:34:30,818 | INFO | healthcare_rag | [d9f7315e] Validation completed | confidence=1.000 | status=validated
+2026-12-11 01:34:30,818 | INFO | healthcare_rag | [d9f7315e] Request completed | duration=0.008s
+2026-12-11 01:34:52,739 | INFO | healthcare_rag | [27d77491] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 01:34:52,745 | INFO | healthcare_rag | [27d77491] Retrieval completed | passages_found=5
+2026-12-11 01:34:52,746 | INFO | healthcare_rag | [27d77491] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-11 01:34:52,746 | INFO | healthcare_rag | [27d77491] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-11 01:34:52,746 | INFO | healthcare_rag | [27d77491] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-11 01:34:52,746 | INFO | healthcare_rag | [27d77491] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-11 01:34:52,746 | INFO | healthcare_rag | [27d77491] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-11 01:34:52,747 | INFO | healthcare_rag | [27d77491] Validation completed | confidence=0.900 | status=validated
+2026-12-11 01:34:52,747 | INFO | healthcare_rag | [27d77491] Request completed | duration=0.008s
+2026-12-11 01:35:40,611 | INFO | healthcare_rag | [608b0d96] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 01:35:40,619 | INFO | healthcare_rag | [608b0d96] Retrieval completed | passages_found=5
+2026-12-11 01:35:40,619 | INFO | healthcare_rag | [608b0d96] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-11 01:35:40,620 | INFO | healthcare_rag | [608b0d96] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-11 01:35:40,620 | INFO | healthcare_rag | [608b0d96] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-11 01:35:40,621 | INFO | healthcare_rag | [608b0d96] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-11 01:35:40,621 | INFO | healthcare_rag | [608b0d96] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-11 01:35:40,622 | INFO | healthcare_rag | [608b0d96] Validation completed | confidence=0.900 | status=validated
+2026-12-11 01:35:40,622 | INFO | healthcare_rag | [608b0d96] Request completed | duration=0.011s
+2026-12-11 01:35:41,803 | INFO | healthcare_rag | [0c9699d1] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 01:35:41,811 | INFO | healthcare_rag | [0c9699d1] Retrieval completed | passages_found=5
+2026-12-11 01:35:41,812 | INFO | healthcare_rag | [0c9699d1] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-11 01:35:41,812 | INFO | healthcare_rag | [0c9699d1] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-11 01:35:41,812 | INFO | healthcare_rag | [0c9699d1] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-11 01:35:41,812 | INFO | healthcare_rag | [0c9699d1] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-11 01:35:41,813 | INFO | healthcare_rag | [0c9699d1] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-11 01:35:41,814 | INFO | healthcare_rag | [0c9699d1] Validation completed | confidence=0.900 | status=validated
+2026-12-11 01:35:41,814 | INFO | healthcare_rag | [0c9699d1] Request completed | duration=0.011s
+2026-12-11 01:36:04,814 | INFO | healthcare_rag | [2203671c] Incoming QA request | question_length=22 | top_k=5
+2026-12-11 01:36:04,821 | INFO | healthcare_rag | [2203671c] Retrieval completed | passages_found=5
+2026-12-11 01:36:04,821 | INFO | healthcare_rag | [2203671c] Retrieved passage 1 | source=who_respiratory_etiquette_2019.md | section=References | score=0.309
+2026-12-11 01:36:04,821 | INFO | healthcare_rag | [2203671c] Retrieved passage 2 | source=who_respiratory_etiquette_2021.md | section=References | score=0.309
+2026-12-11 01:36:04,821 | INFO | healthcare_rag | [2203671c] Retrieved passage 3 | source=who_grading_2020_v5.md | section=Overview | score=0.309
+2026-12-11 01:36:04,821 | INFO | healthcare_rag | [2203671c] Retrieved passage 4 | source=who_respiratory_etiquette_2024.md | section=References | score=0.308
+2026-12-11 01:36:04,821 | INFO | healthcare_rag | [2203671c] Retrieved passage 5 | source=who_respiratory_etiquette_2023.md | section=References | score=0.307
+2026-12-11 01:36:04,822 | INFO | healthcare_rag | [2203671c] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:36:04,822 | INFO | healthcare_rag | [2203671c] Request completed | duration=0.007s
+2026-12-11 01:37:25,147 | INFO | healthcare_rag | [2358ed2e] Incoming QA request | question_length=48 | top_k=5
+2026-12-11 01:37:25,155 | INFO | healthcare_rag | [2358ed2e] Retrieval completed | passages_found=5
+2026-12-11 01:37:25,156 | INFO | healthcare_rag | [2358ed2e] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-11 01:37:25,156 | INFO | healthcare_rag | [2358ed2e] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-11 01:37:25,156 | INFO | healthcare_rag | [2358ed2e] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-11 01:37:25,156 | INFO | healthcare_rag | [2358ed2e] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-11 01:37:25,157 | INFO | healthcare_rag | [2358ed2e] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-11 01:37:25,157 | INFO | healthcare_rag | [2358ed2e] Validation completed | confidence=0.900 | status=validated
+2026-12-11 01:37:25,158 | INFO | healthcare_rag | [2358ed2e] Request completed | duration=0.011s
+2026-12-11 01:38:00,905 | INFO | healthcare_rag | [fafdecb4] Incoming QA request | question_length=22 | top_k=5
+2026-12-11 01:38:00,910 | INFO | healthcare_rag | [fafdecb4] Retrieval completed | passages_found=5
+2026-12-11 01:38:00,910 | INFO | healthcare_rag | [fafdecb4] Retrieved passage 1 | source=who_respiratory_etiquette_2019.md | section=References | score=0.309
+2026-12-11 01:38:00,910 | INFO | healthcare_rag | [fafdecb4] Retrieved passage 2 | source=who_respiratory_etiquette_2021.md | section=References | score=0.309
+2026-12-11 01:38:00,911 | INFO | healthcare_rag | [fafdecb4] Retrieved passage 3 | source=who_grading_2020_v5.md | section=Overview | score=0.309
+2026-12-11 01:38:00,911 | INFO | healthcare_rag | [fafdecb4] Retrieved passage 4 | source=who_respiratory_etiquette_2024.md | section=References | score=0.308
+2026-12-11 01:38:00,911 | INFO | healthcare_rag | [fafdecb4] Retrieved passage 5 | source=who_respiratory_etiquette_2023.md | section=References | score=0.307
+2026-12-11 01:38:00,911 | INFO | healthcare_rag | [fafdecb4] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:38:00,912 | INFO | healthcare_rag | [fafdecb4] Request completed | duration=0.006s
+2026-12-11 01:38:04,917 | INFO | healthcare_rag | [f919893e] Incoming QA request | question_length=22 | top_k=5
+2026-12-11 01:38:04,922 | INFO | healthcare_rag | [f919893e] Retrieval completed | passages_found=5
+2026-12-11 01:38:04,923 | INFO | healthcare_rag | [f919893e] Retrieved passage 1 | source=who_respiratory_etiquette_2019.md | section=References | score=0.309
+2026-12-11 01:38:04,923 | INFO | healthcare_rag | [f919893e] Retrieved passage 2 | source=who_respiratory_etiquette_2021.md | section=References | score=0.309
+2026-12-11 01:38:04,923 | INFO | healthcare_rag | [f919893e] Retrieved passage 3 | source=who_grading_2020_v5.md | section=Overview | score=0.309
+2026-12-11 01:38:04,923 | INFO | healthcare_rag | [f919893e] Retrieved passage 4 | source=who_respiratory_etiquette_2024.md | section=References | score=0.308
+2026-12-11 01:38:04,923 | INFO | healthcare_rag | [f919893e] Retrieved passage 5 | source=who_respiratory_etiquette_2023.md | section=References | score=0.307
+2026-12-11 01:38:04,924 | INFO | healthcare_rag | [f919893e] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:38:04,924 | INFO | healthcare_rag | [f919893e] Request completed | duration=0.007s
+2026-12-11 01:38:24,845 | INFO | healthcare_rag | [abc6c210] Incoming QA request | question_length=22 | top_k=5
+2026-12-11 01:38:24,851 | INFO | healthcare_rag | [abc6c210] Retrieval completed | passages_found=5
+2026-12-11 01:38:24,852 | INFO | healthcare_rag | [abc6c210] Retrieved passage 1 | source=who_respiratory_etiquette_2019.md | section=References | score=0.309
+2026-12-11 01:38:24,852 | INFO | healthcare_rag | [abc6c210] Retrieved passage 2 | source=who_respiratory_etiquette_2021.md | section=References | score=0.309
+2026-12-11 01:38:24,852 | INFO | healthcare_rag | [abc6c210] Retrieved passage 3 | source=who_grading_2020_v5.md | section=Overview | score=0.309
+2026-12-11 01:38:24,853 | INFO | healthcare_rag | [abc6c210] Retrieved passage 4 | source=who_respiratory_etiquette_2024.md | section=References | score=0.308
+2026-12-11 01:38:24,853 | INFO | healthcare_rag | [abc6c210] Retrieved passage 5 | source=who_respiratory_etiquette_2023.md | section=References | score=0.307
+2026-12-11 01:38:24,854 | INFO | healthcare_rag | [abc6c210] Validation completed | confidence=0.000 | status=needs_review
+2026-12-11 01:38:24,854 | INFO | healthcare_rag | [abc6c210] Request completed | duration=0.009s
+2026-12-11 01:47:40,812 | INFO | healthcare_rag | [8c465286] Incoming QA request | question_length=38 | top_k=5
+2026-12-11 01:47:40,826 | INFO | healthcare_rag | [8c465286] Retrieval completed | passages_found=5
+2026-12-11 01:47:40,827 | INFO | healthcare_rag | [8c465286] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-11 01:47:40,827 | INFO | healthcare_rag | [8c465286] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-11 01:47:40,827 | INFO | healthcare_rag | [8c465286] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-11 01:47:40,827 | INFO | healthcare_rag | [8c465286] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-11 01:47:40,827 | INFO | healthcare_rag | [8c465286] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-11 01:47:40,828 | INFO | healthcare_rag | [8c465286] Validation completed | confidence=0.867 | status=validated
+2026-12-11 01:47:40,828 | INFO | healthcare_rag | [8c465286] Request completed | duration=0.016s
+2026-12-11 01:51:55,246 | INFO | healthcare_rag | [e2d536ac] Incoming QA request | question_length=38 | top_k=5
+2026-12-11 01:51:55,258 | INFO | healthcare_rag | [e2d536ac] Retrieval completed | passages_found=5
+2026-12-11 01:51:55,259 | INFO | healthcare_rag | [e2d536ac] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-11 01:51:55,260 | INFO | healthcare_rag | [e2d536ac] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-11 01:51:55,260 | INFO | healthcare_rag | [e2d536ac] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-11 01:51:55,261 | INFO | healthcare_rag | [e2d536ac] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-11 01:51:55,261 | INFO | healthcare_rag | [e2d536ac] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-11 01:51:55,262 | INFO | healthcare_rag | [e2d536ac] Validation completed | confidence=0.867 | status=validated
+2026-12-11 01:51:55,263 | INFO | healthcare_rag | [e2d536ac] Request completed | duration=0.017s
+2026-12-12 00:59:27,871 | INFO | healthcare_rag | [71e05891] Incoming QA request | question_length=43 | top_k=5
+2026-12-12 00:59:27,922 | INFO | healthcare_rag | [71e05891] Retrieval completed | passages_found=5
+2026-12-12 00:59:27,923 | INFO | healthcare_rag | [71e05891] Retrieved passage 1 | source=nih_evidence_hierarchy_2024.md | section=Overview | score=0.670
+2026-12-12 00:59:27,923 | INFO | healthcare_rag | [71e05891] Retrieved passage 2 | source=nih_evidence_hierarchy_2023.md | section=References | score=0.650
+2026-12-12 00:59:27,923 | INFO | healthcare_rag | [71e05891] Retrieved passage 3 | source=nih_evidence_hierarchy_2019.md | section=References | score=0.649
+2026-12-12 00:59:27,923 | INFO | healthcare_rag | [71e05891] Retrieved passage 4 | source=nih_evidence_hierarchy_2020.md | section=References | score=0.648
+2026-12-12 00:59:27,923 | INFO | healthcare_rag | [71e05891] Retrieved passage 5 | source=nih_evidence_hierarchy_2022.md | section=References | score=0.648
+2026-12-12 00:59:27,924 | INFO | healthcare_rag | [71e05891] Validation completed | confidence=0.867 | status=validated
+2026-12-12 00:59:27,924 | INFO | healthcare_rag | [71e05891] Request completed | duration=0.053s
+2026-12-12 00:59:48,683 | INFO | healthcare_rag | [1657015a] Incoming QA request | question_length=48 | top_k=5
+2026-12-12 00:59:48,691 | INFO | healthcare_rag | [1657015a] Retrieval completed | passages_found=5
+2026-12-12 00:59:48,691 | INFO | healthcare_rag | [1657015a] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-12 00:59:48,691 | INFO | healthcare_rag | [1657015a] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-12 00:59:48,691 | INFO | healthcare_rag | [1657015a] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-12 00:59:48,692 | INFO | healthcare_rag | [1657015a] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-12 00:59:48,692 | INFO | healthcare_rag | [1657015a] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-12 00:59:48,692 | INFO | healthcare_rag | [1657015a] Validation completed | confidence=0.900 | status=validated
+2026-12-12 00:59:48,693 | INFO | healthcare_rag | [1657015a] Request completed | duration=0.009s
+2026-12-12 01:01:51,116 | INFO | healthcare_rag | [1b79ca4e] Incoming QA request | question_length=38 | top_k=5
+2026-12-12 01:01:51,124 | INFO | healthcare_rag | [1b79ca4e] Retrieval completed | passages_found=5
+2026-12-12 01:01:51,125 | INFO | healthcare_rag | [1b79ca4e] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-12 01:01:51,126 | INFO | healthcare_rag | [1b79ca4e] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-12 01:01:51,126 | INFO | healthcare_rag | [1b79ca4e] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-12 01:01:51,126 | INFO | healthcare_rag | [1b79ca4e] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-12 01:01:51,127 | INFO | healthcare_rag | [1b79ca4e] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-12 01:01:51,128 | INFO | healthcare_rag | [1b79ca4e] Validation completed | confidence=0.867 | status=validated
+2026-12-12 01:01:51,128 | INFO | healthcare_rag | [1b79ca4e] Request completed | duration=0.012s
+2026-12-12 01:02:46,569 | INFO | healthcare_rag | [b17ca0e7] Incoming QA request | question_length=29 | top_k=5
+2026-12-12 01:02:46,575 | INFO | healthcare_rag | [b17ca0e7] Retrieval completed | passages_found=5
+2026-12-12 01:02:46,576 | INFO | healthcare_rag | [b17ca0e7] Retrieved passage 1 | source=who_grading_2020_v5.md | section=Recommendations | score=0.085
+2026-12-12 01:02:46,576 | INFO | healthcare_rag | [b17ca0e7] Retrieved passage 2 | source=nih_ppe_2023_v2.md | section=Overview | score=0.084
+2026-12-12 01:02:46,576 | INFO | healthcare_rag | [b17ca0e7] Retrieved passage 3 | source=who_environmental_cleaning_2024.md | section=Recommendations | score=0.083
+2026-12-12 01:02:46,576 | INFO | healthcare_rag | [b17ca0e7] Retrieved passage 4 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.083
+2026-12-12 01:02:46,577 | INFO | healthcare_rag | [b17ca0e7] Retrieved passage 5 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.080
+2026-12-12 01:02:46,578 | INFO | healthcare_rag | [b17ca0e7] Validation completed | confidence=0.000 | status=needs_review
+2026-12-12 01:02:46,578 | INFO | healthcare_rag | [b17ca0e7] Request completed | duration=0.010s
+2026-12-12 01:37:16,265 | INFO | healthcare_rag | [9bec4b8a] Incoming QA request | question_length=38 | top_k=5
+2026-12-12 01:37:16,325 | INFO | healthcare_rag | [9bec4b8a] Retrieval completed | passages_found=5
+2026-12-12 01:37:16,325 | INFO | healthcare_rag | [9bec4b8a] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-12 01:37:16,325 | INFO | healthcare_rag | [9bec4b8a] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-12 01:37:16,325 | INFO | healthcare_rag | [9bec4b8a] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-12 01:37:16,325 | INFO | healthcare_rag | [9bec4b8a] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-12 01:37:16,325 | INFO | healthcare_rag | [9bec4b8a] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-12 01:37:16,326 | INFO | healthcare_rag | [9bec4b8a] Validation completed | confidence=0.867 | status=validated
+2026-12-12 01:37:16,326 | INFO | healthcare_rag | [9bec4b8a] Request completed | duration=0.061s
+2026-12-12 01:38:40,568 | INFO | healthcare_rag | [6dfbc3be] Incoming QA request | question_length=29 | top_k=5
+2026-12-12 01:38:40,575 | INFO | healthcare_rag | [6dfbc3be] Retrieval completed | passages_found=5
+2026-12-12 01:38:40,576 | INFO | healthcare_rag | [6dfbc3be] Retrieved passage 1 | source=who_grading_2020_v5.md | section=Recommendations | score=0.085
+2026-12-12 01:38:40,576 | INFO | healthcare_rag | [6dfbc3be] Retrieved passage 2 | source=nih_ppe_2023_v2.md | section=Overview | score=0.084
+2026-12-12 01:38:40,577 | INFO | healthcare_rag | [6dfbc3be] Retrieved passage 3 | source=who_environmental_cleaning_2024.md | section=Recommendations | score=0.083
+2026-12-12 01:38:40,579 | INFO | healthcare_rag | [6dfbc3be] Retrieved passage 4 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.083
+2026-12-12 01:38:40,580 | INFO | healthcare_rag | [6dfbc3be] Retrieved passage 5 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.080
+2026-12-12 01:38:40,581 | INFO | healthcare_rag | [6dfbc3be] Validation completed | confidence=0.000 | status=needs_review
+2026-12-12 01:38:40,581 | INFO | healthcare_rag | [6dfbc3be] Request completed | duration=0.013s
+2026-12-12 01:43:52,175 | INFO | healthcare_rag | [d3622a62] Incoming QA request | question_length=38 | top_k=5
+2026-12-12 01:43:52,191 | INFO | healthcare_rag | [d3622a62] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,191 | INFO | healthcare_rag | [d3622a62] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-12 01:43:52,191 | INFO | healthcare_rag | [d3622a62] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-12 01:43:52,192 | INFO | healthcare_rag | [d3622a62] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-12 01:43:52,192 | INFO | healthcare_rag | [d3622a62] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-12 01:43:52,193 | INFO | healthcare_rag | [d3622a62] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-12 01:43:52,194 | INFO | healthcare_rag | [d3622a62] Validation completed | confidence=0.867 | status=validated
+2026-12-12 01:43:52,194 | INFO | healthcare_rag | [d3622a62] Request completed | duration=0.019s
+2026-12-12 01:43:52,203 | INFO | healthcare_rag | [9373ad27] Incoming QA request | question_length=45 | top_k=5
+2026-12-12 01:43:52,211 | INFO | healthcare_rag | [9373ad27] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,212 | INFO | healthcare_rag | [9373ad27] Retrieved passage 1 | source=who_ppe_2024.md | section=Recommendations | score=0.734
+2026-12-12 01:43:52,212 | INFO | healthcare_rag | [9373ad27] Retrieved passage 2 | source=who_ppe_2024.md | section=Principles | score=0.511
+2026-12-12 01:43:52,212 | INFO | healthcare_rag | [9373ad27] Retrieved passage 3 | source=cdc_ppe_2022_v6.md | section=Overview | score=0.315
+2026-12-12 01:43:52,212 | INFO | healthcare_rag | [9373ad27] Retrieved passage 4 | source=nih_ppe_2023_v2.md | section=Overview | score=0.312
+2026-12-12 01:43:52,213 | INFO | healthcare_rag | [9373ad27] Retrieved passage 5 | source=who_ppe_2024.md | section=Overview | score=0.312
+2026-12-12 01:43:52,213 | INFO | healthcare_rag | [9373ad27] Validation completed | confidence=0.900 | status=validated
+2026-12-12 01:43:52,213 | INFO | healthcare_rag | [9373ad27] Request completed | duration=0.011s
+2026-12-12 01:43:52,219 | INFO | healthcare_rag | [4243ba33] Incoming QA request | question_length=43 | top_k=5
+2026-12-12 01:43:52,232 | INFO | healthcare_rag | [4243ba33] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,232 | INFO | healthcare_rag | [4243ba33] Retrieved passage 1 | source=nih_evidence_hierarchy_2024.md | section=Overview | score=0.670
+2026-12-12 01:43:52,233 | INFO | healthcare_rag | [4243ba33] Retrieved passage 2 | source=nih_evidence_hierarchy_2023.md | section=References | score=0.650
+2026-12-12 01:43:52,233 | INFO | healthcare_rag | [4243ba33] Retrieved passage 3 | source=nih_evidence_hierarchy_2019.md | section=References | score=0.649
+2026-12-12 01:43:52,233 | INFO | healthcare_rag | [4243ba33] Retrieved passage 4 | source=nih_evidence_hierarchy_2020.md | section=References | score=0.648
+2026-12-12 01:43:52,233 | INFO | healthcare_rag | [4243ba33] Retrieved passage 5 | source=nih_evidence_hierarchy_2022.md | section=References | score=0.648
+2026-12-12 01:43:52,234 | INFO | healthcare_rag | [4243ba33] Validation completed | confidence=0.867 | status=validated
+2026-12-12 01:43:52,234 | INFO | healthcare_rag | [4243ba33] Request completed | duration=0.015s
+2026-12-12 01:43:52,242 | INFO | healthcare_rag | [72215222] Incoming QA request | question_length=31 | top_k=5
+2026-12-12 01:43:52,254 | INFO | healthcare_rag | [72215222] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,254 | INFO | healthcare_rag | [72215222] Retrieved passage 1 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.968
+2026-12-12 01:43:52,255 | INFO | healthcare_rag | [72215222] Retrieved passage 2 | source=who_shared_decision_making_2022_v0.md | section=Overview | score=0.968
+2026-12-12 01:43:52,255 | INFO | healthcare_rag | [72215222] Retrieved passage 3 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.936
+2026-12-12 01:43:52,255 | INFO | healthcare_rag | [72215222] Retrieved passage 4 | source=nih_shared_decision_making_2022.md | section=References | score=0.930
+2026-12-12 01:43:52,255 | INFO | healthcare_rag | [72215222] Retrieved passage 5 | source=nih_shared_decision_making_2020.md | section=References | score=0.928
+2026-12-12 01:43:52,256 | INFO | healthcare_rag | [72215222] Validation completed | confidence=1.000 | status=validated
+2026-12-12 01:43:52,256 | INFO | healthcare_rag | [72215222] Request completed | duration=0.014s
+2026-12-12 01:43:52,268 | INFO | healthcare_rag | [c4e9d8d0] Incoming QA request | question_length=48 | top_k=5
+2026-12-12 01:43:52,274 | INFO | healthcare_rag | [c4e9d8d0] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,275 | INFO | healthcare_rag | [c4e9d8d0] Retrieved passage 1 | source=cdc_vaccination_programs_2024.md | section=Recommendations | score=0.728
+2026-12-12 01:43:52,275 | INFO | healthcare_rag | [c4e9d8d0] Retrieved passage 2 | source=cdc_vaccination_programs_2024.md | section=Overview | score=0.308
+2026-12-12 01:43:52,275 | INFO | healthcare_rag | [c4e9d8d0] Retrieved passage 3 | source=cdc_vaccination_programs_2024.md | section=Implementation | score=0.298
+2026-12-12 01:43:52,275 | INFO | healthcare_rag | [c4e9d8d0] Retrieved passage 4 | source=cdc_vaccination_programs_2024.md | section=References | score=0.294
+2026-12-12 01:43:52,275 | INFO | healthcare_rag | [c4e9d8d0] Retrieved passage 5 | source=cdc_vaccination_programs_2021.md | section=References | score=0.294
+2026-12-12 01:43:52,276 | INFO | healthcare_rag | [c4e9d8d0] Validation completed | confidence=0.900 | status=validated
+2026-12-12 01:43:52,277 | INFO | healthcare_rag | [c4e9d8d0] Request completed | duration=0.009s
+2026-12-12 01:43:52,284 | INFO | healthcare_rag | [646e33ec] Incoming QA request | question_length=29 | top_k=5
+2026-12-12 01:43:52,294 | INFO | healthcare_rag | [646e33ec] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,295 | INFO | healthcare_rag | [646e33ec] Retrieved passage 1 | source=who_grading_2020_v5.md | section=Recommendations | score=0.085
+2026-12-12 01:43:52,296 | INFO | healthcare_rag | [646e33ec] Retrieved passage 2 | source=nih_ppe_2023_v2.md | section=Overview | score=0.084
+2026-12-12 01:43:52,296 | INFO | healthcare_rag | [646e33ec] Retrieved passage 3 | source=who_environmental_cleaning_2024.md | section=Recommendations | score=0.083
+2026-12-12 01:43:52,296 | INFO | healthcare_rag | [646e33ec] Retrieved passage 4 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.083
+2026-12-12 01:43:52,296 | INFO | healthcare_rag | [646e33ec] Retrieved passage 5 | source=nih_shared_decision_making_2024.md | section=Overview | score=0.080
+2026-12-12 01:43:52,297 | INFO | healthcare_rag | [646e33ec] Validation completed | confidence=0.000 | status=needs_review
+2026-12-12 01:43:52,297 | INFO | healthcare_rag | [646e33ec] Request completed | duration=0.013s
+2026-12-12 01:43:52,302 | INFO | healthcare_rag | [653db530] Incoming QA request | question_length=42 | top_k=5
+2026-12-12 01:43:52,308 | INFO | healthcare_rag | [653db530] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,308 | INFO | healthcare_rag | [653db530] Retrieved passage 1 | source=nih_ppe_2023_v2.md | section=Overview | score=0.086
+2026-12-12 01:43:52,308 | INFO | healthcare_rag | [653db530] Retrieved passage 2 | source=nih_shared_decision_making_2021.md | section=References | score=0.085
+2026-12-12 01:43:52,309 | INFO | healthcare_rag | [653db530] Retrieved passage 3 | source=cdc_ppe_2022_v6.md | section=Overview | score=0.085
+2026-12-12 01:43:52,310 | INFO | healthcare_rag | [653db530] Retrieved passage 4 | source=cdc_vaccination_programs_2021.md | section=References | score=0.085
+2026-12-12 01:43:52,311 | INFO | healthcare_rag | [653db530] Retrieved passage 5 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.085
+2026-12-12 01:43:52,311 | INFO | healthcare_rag | [653db530] Validation completed | confidence=0.000 | status=needs_review
+2026-12-12 01:43:52,311 | INFO | healthcare_rag | [653db530] Request completed | duration=0.009s
+2026-12-12 01:43:52,321 | INFO | healthcare_rag | [db75269a] Incoming QA request | question_length=48 | top_k=5
+2026-12-12 01:43:52,328 | INFO | healthcare_rag | [db75269a] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,329 | INFO | healthcare_rag | [db75269a] Retrieved passage 1 | source=who_shared_decision_making_2022_v0.md | section=Recommendations | score=0.098
+2026-12-12 01:43:52,329 | INFO | healthcare_rag | [db75269a] Retrieved passage 2 | source=cdc_respiratory_seasons_2024.md | section=Recommendations | score=0.090
+2026-12-12 01:43:52,329 | INFO | healthcare_rag | [db75269a] Retrieved passage 3 | source=who_ppe_2024.md | section=Recommendations | score=0.089
+2026-12-12 01:43:52,329 | INFO | healthcare_rag | [db75269a] Retrieved passage 4 | source=cdc_isolation_and_return_to_work_2024.md | section=Overview | score=0.087
+2026-12-12 01:43:52,329 | INFO | healthcare_rag | [db75269a] Retrieved passage 5 | source=who_respiratory_etiquette_2024.md | section=Recommendations | score=0.083
+2026-12-12 01:43:52,330 | INFO | healthcare_rag | [db75269a] Validation completed | confidence=0.000 | status=needs_review
+2026-12-12 01:43:52,330 | INFO | healthcare_rag | [db75269a] Request completed | duration=0.009s
+2026-12-12 01:43:52,335 | INFO | healthcare_rag | [e4e98555] Incoming QA request | question_length=21 | top_k=5
+2026-12-12 01:43:52,342 | INFO | healthcare_rag | [e4e98555] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,342 | INFO | healthcare_rag | [e4e98555] Retrieved passage 1 | source=cdc_respiratory_seasons_2024.md | section=Recommendations | score=0.294
+2026-12-12 01:43:52,342 | INFO | healthcare_rag | [e4e98555] Retrieved passage 2 | source=nih_shared_decision_making_2022.md | section=References | score=0.080
+2026-12-12 01:43:52,342 | INFO | healthcare_rag | [e4e98555] Retrieved passage 3 | source=nih_shared_decision_making_2019.md | section=References | score=0.080
+2026-12-12 01:43:52,342 | INFO | healthcare_rag | [e4e98555] Retrieved passage 4 | source=nih_shared_decision_making_2020.md | section=References | score=0.080
+2026-12-12 01:43:52,343 | INFO | healthcare_rag | [e4e98555] Retrieved passage 5 | source=who_environmental_cleaning_2024.md | section=Overview | score=0.079
+2026-12-12 01:43:52,344 | INFO | healthcare_rag | [e4e98555] Validation completed | confidence=0.000 | status=needs_review
+2026-12-12 01:43:52,344 | INFO | healthcare_rag | [e4e98555] Request completed | duration=0.009s
+2026-12-12 01:43:52,350 | INFO | healthcare_rag | [ade56f1f] Incoming QA request | question_length=79 | top_k=5
+2026-12-12 01:43:52,364 | INFO | healthcare_rag | [ade56f1f] Retrieval completed | passages_found=5
+2026-12-12 01:43:52,364 | INFO | healthcare_rag | [ade56f1f] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Principles | score=0.449
+2026-12-12 01:43:52,365 | INFO | healthcare_rag | [ade56f1f] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.443
+2026-12-12 01:43:52,365 | INFO | healthcare_rag | [ade56f1f] Retrieved passage 3 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.338
+2026-12-12 01:43:52,365 | INFO | healthcare_rag | [ade56f1f] Retrieved passage 4 | source=who_hand_hygiene_2024.md | section=Overview | score=0.337
+2026-12-12 01:43:52,365 | INFO | healthcare_rag | [ade56f1f] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.328
+2026-12-12 01:43:52,365 | INFO | healthcare_rag | [ade56f1f] Validation completed | confidence=0.000 | status=needs_review
+2026-12-12 01:43:52,365 | INFO | healthcare_rag | [ade56f1f] Request completed | duration=0.015s
+2026-12-12 01:44:02,045 | INFO | healthcare_rag | [96888f15] Incoming QA request | question_length=38 | top_k=5
+2026-12-12 01:44:02,049 | INFO | healthcare_rag | [96888f15] Retrieval completed | passages_found=5
+2026-12-12 01:44:02,050 | INFO | healthcare_rag | [96888f15] Retrieved passage 1 | source=who_hand_hygiene_2024.md | section=Recommendations | score=0.935
+2026-12-12 01:44:02,050 | INFO | healthcare_rag | [96888f15] Retrieved passage 2 | source=who_hand_hygiene_2024.md | section=Principles | score=0.934
+2026-12-12 01:44:02,050 | INFO | healthcare_rag | [96888f15] Retrieved passage 3 | source=who_hand_hygiene_2024.md | section=Overview | score=0.674
+2026-12-12 01:44:02,050 | INFO | healthcare_rag | [96888f15] Retrieved passage 4 | source=cdc_hand_hygiene_2020_v3.md | section=Overview | score=0.673
+2026-12-12 01:44:02,050 | INFO | healthcare_rag | [96888f15] Retrieved passage 5 | source=who_hand_hygiene_2024.md | section=Implementation | score=0.650
+2026-12-12 01:44:02,050 | INFO | healthcare_rag | [96888f15] Validation completed | confidence=0.867 | status=validated
+2026-12-12 01:44:02,051 | INFO | healthcare_rag | [96888f15] Request completed | duration=0.006s
